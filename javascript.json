@@ -1,0 +1,16 @@
+{
+  "Print to console": {
+    "prefix": "log",
+    "body": ["console.log('$1');"],
+    "description": "Log output to console"
+  },
+  "Function": {
+    "prefix": "func",
+    "body": [
+      "function $1($2) {",
+      "  $3",
+      "}"
+    ],
+    "description": "Create a function"
+  }
+}
